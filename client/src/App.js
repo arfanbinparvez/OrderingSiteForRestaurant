@@ -14,7 +14,7 @@ function App() {
 
   // Fetch foods from backend
   useEffect(() => {
-    fetch("http://localhost:5000/api/foods")
+    fetch("https://lakeside-cafe-backend.onrender.com/api/foods")
       .then((res) => res.json())
       .then((data) => setFoods(data))
       .catch((error) => console.log(error));
@@ -78,7 +78,7 @@ function App() {
 
     try {
       const response = await fetch(
-        "http://localhost:5000/api/orders",
+        "https://lakeside-cafe-backend.onrender.com/api/orders",
         {
           method: "POST",
           headers: {
