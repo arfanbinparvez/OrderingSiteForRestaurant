@@ -1,0 +1,10 @@
+node_modules/
+build/
+.env
+
+client/node_modules/
+client/build/
+
+server/node_modules/
+
+*.log
