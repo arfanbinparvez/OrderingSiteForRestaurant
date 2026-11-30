@@ -1,4 +1,4 @@
-# FoodOrderingWebsite — Lakeside Cafe
+# Food Ordering Website 
 
 A full-stack restaurant ordering platform with a customer storefront and an admin management portal. Customers can browse the menu, place dine-in or takeaway orders, apply coupons, and receive an order token. Admins manage dishes, tables, orders, coupons, gallery photos, and store settings.
 
