@@ -51,12 +51,12 @@ FoodOrderingWebsite/
 - **Home page** — Hero video, falling food-item animation, About section, image gallery
 - **Menu** — Dish grid with category pills, search, veg/non-veg filter, bestseller tags
 - **Cart** — Quantity controls, kitchen notes, table selection (dine-in) or counter pickup (takeaway)
-- **Coupons** — `FESTIVE20` (20% off), `DINE10` (10% off)
+- **Coupons** — coupons created by admin
 - **Order confirmation** — Token number, order summary, "Start New Order"
 - **Reviews / Testimonials** — Star ratings, add your own review
 
 ### Admin Panel (`/admin`)
-- **Login** — `admin` / `admin123`
+- **Login** — user/password
 - **Dashboard** — Order/revenue stats, available tables, quick links
 - **Dishes** — Add, edit, delete, toggle availability, bestseller flag, image upload
 - **Orders** — View all orders with status

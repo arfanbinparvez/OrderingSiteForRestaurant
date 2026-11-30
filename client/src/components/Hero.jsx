@@ -1,13 +1,9 @@
 function Hero() {
   return (
     <div className="hero">
-      <h2>Delicious Food Delivered Fresh</h2>
-
-      <p>
-        Welcome to Lakeside Cafe. Enjoy the best meals at affordable prices.
-      </p>
-
-      <button>Order Now</button>
+      <h2>Welcome to Lakeside Cafe</h2>
+      <p>Enjoy a wonderful dine-in experience. Browse our menu, place your order, and we&apos;ll bring it to your table.</p>
+      <button className="btn-primary">View Menu</button>
     </div>
   );
 }

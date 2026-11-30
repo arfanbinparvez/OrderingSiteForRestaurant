@@ -8,3 +8,5 @@ client/build/
 server/node_modules/
 
 *.log
+.kilo/
+.kombai/

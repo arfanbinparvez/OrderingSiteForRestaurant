@@ -1,7 +1,7 @@
 function Footer() {
   return (
     <footer className="footer">
-      <p>© 2026 Lakeside Cafe. All Rights Reserved.</p>
+      <p>&copy; 2025 Lakeside Cafe. Dine-in ordering system. All Rights Reserved.</p>
     </footer>
   );
 }

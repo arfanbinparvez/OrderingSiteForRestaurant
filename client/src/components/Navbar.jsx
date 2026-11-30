@@ -1,12 +1,24 @@
-function Navbar({ cartCount }) {
+import { Link } from "react-router-dom";
+
+function Navbar({ cartCount, onCartToggle }) {
   return (
     <nav className="navbar">
-      <h1>Lakeside Cafe</h1>
+      <div className="brand">
+        Lakeside <span>Cafe</span>
+      </div>
 
       <ul>
-        <li>Home</li>
-        <li>Menu</li>
-        <li>Cart ({cartCount})</li>
+        <li>
+          <Link to="/">Menu</Link>
+        </li>
+        <li>
+          <button onClick={onCartToggle} className="cart-btn">
+            Cart <span className="cart-badge">{cartCount}</span>
+          </button>
+        </li>
+        <li>
+          <Link to="/admin">Admin</Link>
+        </li>
       </ul>
     </nav>
   );

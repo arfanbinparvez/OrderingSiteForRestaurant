@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="260" viewBox="0 0 360 260" fill="none">
+  <g stroke="#cbb99f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity=".22">
+    <!-- plate and fork -->
+    <circle cx="55" cy="58" r="25"/><circle cx="55" cy="58" r="18"/>
+    <path d="M91 37v42m-7-42v14m7-14v14m7-14v14m-7 0v28"/>
+    <!-- burger -->
+    <path d="M175 45c2-13 14-21 30-21s28 8 30 21H175Zm-4 8h68v7h-68zm0 11h68v7h-68zm3 11h62c-2 13-13 19-31 19s-29-6-31-19Z"/>
+    <path d="m188 34 2 1m11-5 2 1m14 1 2 1m7 7 2 1"/>
+    <!-- pizza slice -->
+    <path d="m54 162 60-18-31 61c-7 12-23 10-28-2l-7-17c-4-10-2-19 6-24Z"/>
+    <path d="m64 163 39-12-22 42c-3 5-9 5-12-1l-7-15c-2-5-1-10 2-14Z"/>
+    <circle cx="79" cy="166" r="3"/><circle cx="94" cy="160" r="3"/><circle cx="78" cy="182" r="3"/>
+    <!-- cup -->
+    <path d="M188 157h39l-4 51h-31l-4-51Zm39 8h10c8 0 8 17-1 17h-10M196 149h23"/>
+    <!-- leafy garnish -->
+    <path d="M310 48c-2 26 8 42 28 47-2-20-12-36-28-47Zm-1 5c-18 3-29 16-30 37 17-4 28-17 30-37Zm0 1v46m-1-27 14 11m-15-10-11 9"/>
+    <!-- noodles -->
+    <path d="M280 177c17-18 43-16 54 0 8 12-1 26-15 26h-34c-14 0-21-14-5-26Zm1-7c-2-8 4-13 9-8 5 5 8-3 3-7m8 14c-2-8 4-13 9-8 5 5 8-3 3-7m8 15c-2-8 4-13 9-8 5 5 8-3 3-7"/>
+  </g>
+</svg>
